@@ -1,7 +1,7 @@
 autopep8==2.3.2
 certifi==2026.10.23
 chardet==7.7.0
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
 colorama==0.4.6
 cryptography==50.0.2
 idna==3.20
