@@ -13,7 +13,7 @@ dependencies = [
     "cryptography==50.0.2",
     "idna==3.20",
     "iniconfig==2.3.1",
-    "packaging==26.3",
+    "packaging==26.4",
     "paramiko==5.1.0",
     "pillow==13.0.0",
     "ping3==5.1.6",
