@@ -10,7 +10,7 @@ dependencies = [
     "chardet==7.7.0",
     "charset-normalizer==3.5.3",
     "colorama==0.4.6",
-    "cryptography==50.0.2",
+    "cryptography==51.0.1",
     "idna==3.21",
     "iniconfig==2.3.1",
     "packaging==26.4",
