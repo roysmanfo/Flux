@@ -28,7 +28,7 @@ dependencies = [
     "python-magic-bin==0.4.14 ; sys_platform == 'win32'",
     "requests==2.34.2",
     "tomli==2.5.0",
-    "urllib3==2.8.0",
+    "urllib3==2.8.1",
     "watchdog==7.1.1",
     "windows-curses==2.4.2 ; sys_platform == 'win32'",
 ]
